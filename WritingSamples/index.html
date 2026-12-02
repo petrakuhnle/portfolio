@@ -10,29 +10,30 @@
 <meta property="og:url" content="https://petrakuhnle.github.io/portfolio/WritingSamples/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#22344C;--body:#33475C;--quiet:#5E6F7E;--accent:#6E7AA5;--rule:#D5DBE2;--tint:#F3F5F8}
+:root{--ink:#22344C;--body:#3A4656;--quiet:#6B7686;--accent:#6E7AA5;--rule:#D9DDE4;--tint:#F4F5F8}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--body);font-family:'IBM Plex Sans',sans-serif;font-size:17px;line-height:1.6}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#fff;color:var(--body);font-family:'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6}
 .page{max-width:900px;margin:0 auto;padding:0 28px 80px}
 p{margin:0 0 .9em;max-width:42em}
 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 strong{font-weight:600;color:var(--ink)}
-.mono,.nav,.kicker,.links,.meta,.label,.ba b,footer{font-family:'JetBrains Mono',monospace}
+.mono,.nav,.kicker,.links,.meta,.label,.ba b,footer{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace}
 .nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .nav a{color:var(--quiet);text-decoration:none}.nav a:hover{color:var(--ink)}
-.nav .home{color:var(--ink);font-weight:700}
+.nav .home{color:var(--ink);font-weight:600}
 .nav span{display:flex;gap:22px}
-.masthead{padding:64px 0 36px}
+.masthead{padding:64px 0 32px;border-bottom:1.5px solid var(--ink)}
 h1{font-size:clamp(36px,5vw,48px);font-weight:700;letter-spacing:-.02em;line-height:1;color:var(--ink);margin:0 0 10px}
-.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:500;margin:0 0 22px}
+.masthead .kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 22px}
 .masthead p{font-size:19px;line-height:1.55;max-width:34em;color:var(--body)}
 .links{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;margin-top:14px}
 .links a{color:var(--quiet)}
-section{border-top:2px solid var(--ink);padding:14px 0 0;margin-top:36px}
-.label{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:0 0 22px}
+section{padding:0;margin-top:44px}
+.label{max-width:none;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin:0 0 22px;padding-bottom:7px;border-bottom:1px solid var(--rule)}
 h2{font-size:clamp(22px,2.6vw,26px);font-weight:700;line-height:1.25;color:var(--ink);margin:0 0 6px}
 h3{font-size:21px;font-weight:700;line-height:1.25;color:var(--ink);margin:56px 0 6px}
 h4{font-size:15px;font-weight:600;color:var(--ink);margin:28px 0 4px}
@@ -42,38 +43,38 @@ ul{margin:0 0 1em;padding-left:1.2em;max-width:42em}
 li{margin-bottom:.4em}
 .ba{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0 20px}
 @media(min-width:720px){.ba{grid-template-columns:1fr 1fr}}
-.ba div{padding:20px 22px;border-radius:4px;background:var(--tint);font-size:15px;line-height:1.55}
+.ba div{padding:22px 24px;border-radius:12px;background:var(--tint);font-size:15px;line-height:1.55}
 .ba .before{color:var(--quiet)}
-.ba .after{color:var(--ink);border-left:3px solid var(--accent)}
-.ba b{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet);margin-bottom:8px}
+.ba .after{color:var(--ink);box-shadow:inset 3px 0 0 var(--accent)}
+.ba b{display:block;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet);margin-bottom:8px}
 .ba .after b{color:var(--accent)}
 .ba p{font-size:15px;margin:0 0 .7em;color:inherit}.ba p:last-child{margin:0}
 .why{font-size:15px;color:var(--body)}
-code{font-family:'JetBrains Mono',monospace;font-size:.85em;background:var(--tint);padding:1px 5px;border-radius:3px}
+code{font-family:'IBM Plex Mono',monospace;font-size:.85em;background:var(--tint);padding:1px 5px;border-radius:3px}
 footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);font-size:12px;color:var(--quiet)}
 footer a{color:var(--quiet)}
 @media print{
   body{font-size:12px;line-height:1.55}
   .page{padding:0;max-width:none}
   .nav,.links .web,footer{display:none}
-  .masthead{padding:0 0 14px}
-  h1{font-size:30px;margin-bottom:6px}
-  .kicker{font-size:11.5px;margin-bottom:10px}
+  .masthead{padding:0 0 14px;margin-bottom:4px}
+  h1{font-size:27pt;margin-bottom:7px}
+  .masthead .kicker{font-size:9.5pt;margin-bottom:10px}
   .masthead p{font-size:12.5px;line-height:1.6;max-width:48em}
   .links{font-size:10px;margin-top:6px}
-  section{margin-top:16px;padding-top:9px}
-  .label{font-size:10.5px;margin-bottom:12px}
+  section{margin-top:18px}
+  .label{font-size:9pt;margin-bottom:10px;padding-bottom:5px}
   h2{font-size:15px;break-after:avoid}
   h3{font-size:13.5px;margin-top:22px;break-after:avoid}
   h4{font-size:12.5px;margin-top:14px;break-after:avoid}
   .meta{font-size:10px;margin-bottom:8px;break-after:avoid}
   .ba{grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 10px;break-inside:avoid}
-  .ba div{padding:10px 12px}
+  .ba div{padding:11px 13px;border-radius:8px}
   .ba div,.ba p,.why{font-size:11px}
   .ba b{font-size:9.5px;margin-bottom:5px}
   code{font-size:10.5px}
   .pb{break-before:page}
-  @page{size:A4;margin:14mm 15mm}
+  @page{size:A4;margin:16mm 17mm 16mm}
 }
 </style>
 </head>
@@ -102,7 +103,7 @@ footer a{color:var(--quiet)}
 <section id="about">
   <p class="label">About my writing</p>
   <p>From 2016 to 2020 I worked at AppleCare in Cork. I started in iTunes &amp; App Store support and became a Tier 4 Pro Apps Advisor for Logic Pro and Final Cut Pro. Every day I took users through Apple's troubleshooting guides in German and English. I adapted each step to the person and reported guides that were unclear or out of date. In 2018 I received the AppleCare Excellence Award.</p>
-  <p>After Apple I worked as a UI/UX designer, writing user stories and specs. In 2026 I contributed to the MDN and librosa documentation. German is my first language. I've lived and worked in English since 2012, and I speak Dutch fluently.</p>
+  <p>After Apple I worked as a UI/UX designer, writing user stories and specs. In 2026 I contributed to the MDN and librosa documentation. German is my first language. I've lived and worked in English and in Dutch for more than five years each.</p>
 </section>
 
 <section id="published">
@@ -117,7 +118,7 @@ footer a{color:var(--quiet)}
       <p>An audio session represents the aggregated audio output from a web page. It allows web pages to express the general nature of their audio output, such as playback, recording, or transient sounds like notifications. The platform can then use this information to determine how web-based audio should interact with other applications on the device, for example, whether web audio should pause other audio or play alongside it.</p>
     </div>
     <div class="after"><b>After</b>
-      <p>The AudioSession interface of the Audio Session API lets a web page declare the type of audio it is producing — for example music playback, a video call, or a short notification. The platform uses that declaration to decide how the page's audio and audio from other applications and tabs should coexist — whether to pause, duck (lower the volume), or play in parallel.</p>
+      <p>The AudioSession interface of the Audio Session API lets a web page declare the type of audio it is producing, for example music playback, a video call, or a short notification. The platform uses that declaration to decide how the page's audio and audio from other applications and tabs should coexist: whether to pause, duck (lower the volume), or play in parallel.</p>
     </div>
   </div>
   <ul>
@@ -134,7 +135,7 @@ footer a{color:var(--quiet)}
   <p class="meta">Merged 27 Apr 2026 · <a href="https://github.com/mdn/content/pull/43936">mdn/content #43936</a></p>
   <div class="ba">
     <div class="before"><b>Before</b><p>“Sources provide arrays of sound intensities (samples) at very small timeslices”</p></div>
-    <div class="after"><b>After</b><p>“Sources provide arrays of samples — measurements of the audio signal's amplitude at successive moments in time”</p></div>
+    <div class="after"><b>After</b><p>“Sources provide arrays of samples, measurements of the audio signal's amplitude at successive moments in time”</p></div>
   </div>
   <p class="why">Sound intensity is a different quantity. A sample measures amplitude.</p>
 
