@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Writing Samples · Petra Kühnle</title>
-<meta name="description" content="Writing samples by Petra Kühnle: published MDN and librosa documentation, a two-level Help topic, in-app strings in English, German and Dutch.">
+<meta name="description" content="Writing samples by Petra Kühnle: published documentation for the MDN Web Audio API and the librosa audio library.">
 <meta property="og:title" content="Writing Samples · Petra Kühnle">
-<meta property="og:description" content="Published audio documentation on MDN and librosa, Help and UX writing samples in EN, DE and NL.">
+<meta property="og:description" content="Published audio documentation on MDN Web Docs and librosa.">
 <meta property="og:url" content="https://petrakuhnle.github.io/portfolio/WritingSamples/">
 <style>
 :root{--ink:#1d1d1f;--body:#424245;--quiet:#6e6e73;--link:#6E7AA5;--rule:#d2d2d7;--gray:#f5f5f7}
@@ -30,34 +30,26 @@ h1{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue
 section{padding:72px 0 0}
 section.gray{background:var(--gray);margin:72px calc(50% - 50vw) 0;padding:72px calc(50vw - 50%) 72px}
 .eyebrow{display:block;font-size:14px;font-weight:600;color:var(--quiet);letter-spacing:-.01em;margin:0 0 6px}
-.eyebrow.pub{color:#248a3d}.eyebrow.smp{color:#b25000}
+.eyebrow.pub{color:#248a3d}
 h2{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(28px,3.6vw,40px);font-weight:600;line-height:1.1;letter-spacing:0;margin:0 0 12px}
 h3{font-size:24px;font-weight:600;line-height:1.17;margin:48px 0 10px}
 .meta{font-size:14px;color:var(--quiet);margin:0 0 20px}
-.tag{display:none}
 ul,ol{margin:0 0 1em;padding-left:1.2em;max-width:42em;color:var(--body)}
 li{margin-bottom:.45em}
 .ba{display:grid;grid-template-columns:1fr;gap:16px;margin:24px 0 26px}
 @media(min-width:760px){.ba{grid-template-columns:1fr 1fr}}
 .ba div{padding:26px 28px;border-radius:18px;font-size:15px;line-height:1.5;background:#fff}
-section:not(.gray) .ba div{background:var(--gray)}
 .ba .before{color:var(--quiet)}
 .ba b{display:block;font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--quiet);margin-bottom:10px}
 .ba .after b{color:var(--link)}
 .ba p{font-size:15px;margin:0 0 .7em;color:inherit}.ba p:last-child{margin:0}
 code{font-family:"SF Mono",ui-monospace,Menlo,monospace;font-size:.86em;background:rgba(0,0,0,.05);padding:1px 6px;border-radius:5px}
 .tablewrap{overflow-x:auto;background:#fff;border-radius:18px;padding:6px 18px;margin:20px 0 26px}
-section:not(.gray) .tablewrap{background:var(--gray)}
 table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
 th,td{text-align:left;vertical-align:top;padding:14px 10px;border-bottom:1px solid var(--rule)}
 tr:last-child td{border-bottom:0}
 th{font-size:12px;font-weight:600;color:var(--quiet)}
 td.q{color:var(--quiet)}
-.help{background:#fff;border-radius:18px;padding:30px 32px;margin:18px 0}
-.help h4{font-size:19px;font-weight:600;margin:0 0 12px}
-.help p,.help li{font-size:16px}
-.ui{font-weight:600;color:var(--ink)}
-.note{font-size:14px;color:var(--quiet)}
 footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--rule);font-size:12px;color:var(--quiet)}
 @media print{
   body{font-size:10.5pt;letter-spacing:0}
@@ -67,15 +59,14 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--rule);font-si
   .masthead .links{justify-content:flex-start}
   h1{font-size:26pt}
   section,section.gray{padding:14px 0 0;margin:0;background:none}
-  #help,#strings{break-before:page}
   .tablewrap{break-inside:avoid}
   h2{font-size:17pt;break-after:avoid}
-  h3,h4,.meta,.eyebrow{break-after:avoid}
+  h3,.meta,.eyebrow{break-after:avoid}
   h3{margin-top:22px}
-  .ba,.help,table,tr{break-inside:avoid}
+  .ba,table,tr{break-inside:avoid}
   .ba{grid-template-columns:1fr 1fr}
-  .ba div,.help,.tablewrap{background:#f5f5f7 !important;padding:12px 14px;border-radius:10px}
-  .ba p,.help p,.help li,table{font-size:9.5pt}
+  .ba div,.tablewrap{background:#f5f5f7 !important;padding:12px 14px;border-radius:10px}
+  .ba p,table{font-size:9.5pt}
   @page{size:A4;margin:16mm 16mm 18mm}
 }
 </style>
@@ -85,15 +76,14 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--rule);font-si
 
 <nav class="nav" aria-label="Site"><ul>
   <li><a href="../product-design/">Petra Kühnle</a></li>
+  <li><a href="#about">About</a></li>
   <li><a href="#published">Published docs</a></li>
-  <li><a href="#help">Help topic</a></li>
-  <li><a href="#strings">UX strings</a></li>
 </ul></nav>
 
 <header class="masthead">
   <h1>Petra Kühnle</h1>
-  <p class="kicker">Writing samples. Help, UX writing and documentation for audio software.</p>
-  <p>I write Help and interface text for music and audio software, in English, German and Dutch.</p>
+  <p class="kicker">Writing samples. Documentation for audio software.</p>
+  <p>Published documentation I contributed to open-source audio projects.</p>
   <div class="links">
     <a href="mailto:petra.kuehnle@gmail.com">petra.kuehnle@gmail.com</a>
     <a class="web" href="Writing_Samples_Petra_Kuehnle.pdf">Download as PDF</a>
@@ -149,68 +139,6 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--rule);font-si
     <li>Markdown and reStructuredText, reviewed by the maintainer on GitHub.</li>
   </ul>
 </section>
-
-<section id="help">
-  <span class="eyebrow smp">Sample</span><h2>Help topic for beginners and pros</h2>
-  <p>Recording latency comes up often in Pro Apps support. Here it is written twice, for a beginner and for a pro.</p>
-
-  <div class="help">
-    <h4>For a new user: If you hear yourself late when you record</h4>
-    <p>When you play or sing, you might hear your own sound a moment after you make it. This delay is called <em>latency</em>. You can make it shorter:</p>
-    <ol>
-      <li>Choose <span class="ui">Logic Pro &gt; Settings &gt; Audio</span>, then click <span class="ui">Devices</span>.</li>
-      <li>Choose a smaller <span class="ui">I/O Buffer Size</span>, such as 128.</li>
-      <li>Play a few notes. If you hear clicks or crackles, or see a System Overload message, choose the next larger size.</li>
-    </ol>
-    <p>When you finish recording and start mixing, set the buffer size back to a larger value. Mixing uses more of your Mac's processing power, and a larger buffer gives it room.</p>
-  </div>
-
-  <div class="help">
-    <h4>For a professional: Reduce monitoring latency</h4>
-    <p>Round-trip latency depends on the I/O buffer size, the sample rate, and your audio interface's driver.</p>
-    <ul>
-      <li>Set <span class="ui">I/O Buffer Size</span> in <span class="ui">Settings &gt; Audio &gt; Devices</span>. Use 32–128 samples to track and 512–1024 to mix.</li>
-      <li>At the same buffer size, a higher sample rate gives lower latency, but uses more CPU.</li>
-      <li>Plug-ins with lookahead, such as linear-phase EQs and some limiters, add delay to every track. Bypass them while tracking.</li>
-      <li>If your interface has direct (zero-latency) monitoring, use it, and mute the input in Logic so you don't hear yourself twice.</li>
-    </ul>
-  </div>
-
-  <ul>
-    <li>The beginner version explains one term and what to watch for.</li>
-    <li>The pro version skips the basics and lists trade-offs.</li>
-    <li>At Apple I made this choice at the start of each conversation.</li>
-  </ul>
-</section>
-
-<section id="strings" class="gray">
-  <span class="eyebrow smp">Sample</span><h2>In-app strings in English, German and Dutch</h2>
-  <p>Three technical messages, rewritten so a musician knows what to do, then localized. The drafts are mine, not Apple text.</p>
-  <div class="tablewrap"><table>
-    <thead><tr><th>Moment</th><th>Draft</th><th>English</th><th>Deutsch</th><th>Nederlands</th></tr></thead>
-    <tbody>
-      <tr><td>Plug-in fails to load</td><td class="q">Error: AU validation failed. Plug-in could not be loaded.</td>
-        <td><strong>“{plugin}” couldn’t be opened.</strong> The plug-in didn’t pass the system check. Ask the developer for an update for this Mac.<br><span class="ui">[Show in Plug-in Manager]</span></td>
-        <td><strong>„{plugin}“ konnte nicht geöffnet werden.</strong> Das Plug-in hat die Systemprüfung nicht bestanden. Frag den Hersteller nach einem Update für diesen Mac.<br><span class="ui">[Im Plug-in-Manager zeigen]</span></td>
-        <td><strong>Kan ‘{plugin}’ niet openen.</strong> De plug-in heeft de systeemcontrole niet doorstaan. Vraag de ontwikkelaar om een update voor deze Mac.<br><span class="ui">[Toon in Plug-in-beheer]</span></td></tr>
-      <tr><td>Disk full while recording</td><td class="q">Disk too slow or full. Recording stopped.</td>
-        <td><strong>Recording stopped.</strong> There isn’t enough space on “{disk}”. Free up space or record to another disk.</td>
-        <td><strong>Aufnahme gestoppt.</strong> Auf „{disk}“ ist nicht genug Platz. Gib Speicherplatz frei oder nimm auf einem anderen Laufwerk auf.</td>
-        <td><strong>Opname gestopt.</strong> Er is niet genoeg ruimte op ‘{disk}’. Maak ruimte vrij of neem op naar een andere schijf.</td></tr>
-      <tr><td>Empty track area</td><td class="q">No regions.</td>
-        <td>Drag an audio file here, or press R to record.</td>
-        <td>Zieh eine Audiodatei hierher oder drück R, um aufzunehmen.</td>
-        <td>Sleep een audiobestand hierheen of druk op R om op te nemen.</td></tr>
-    </tbody>
-  </table></div>
-  <ul>
-    <li>Each message says what happened and what to do next.</li>
-    <li>The app fills in <code>{plugin}</code> and <code>{disk}</code> with the user's own names. They stay the same in every language.</li>
-    <li>“AU validation” became “system check”. The details stay in the log.</li>
-    <li>German runs longer and uses „“ quotes. <em>Du</em> or <em>Sie</em> follows Apple's German style guide.</li>
-  </ul>
-</section>
-
 
 </main>
 
