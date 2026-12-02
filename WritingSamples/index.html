@@ -15,43 +15,43 @@
 :root{--ink:#22344C;--body:#3A4656;--quiet:#6B7686;--accent:#6E7AA5;--rule:#D9DDE4;--tint:#F4F5F8}
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{margin:0;background:#fff;color:var(--body);font-family:'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6}
+body{margin:0;background:#fff;color:var(--body);font-family:'IBM Plex Sans','Helvetica Neue',Helvetica,Arial,sans-serif;font-size:18px;line-height:1.6}
 .page{max-width:900px;margin:0 auto;padding:0 28px 80px}
 p{margin:0 0 .9em;max-width:42em}
 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 strong{font-weight:600;color:var(--ink)}
 .mono,.nav,.kicker,.links,.meta,.label,.ba b,footer{font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace}
-.nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 .nav a{color:var(--quiet);text-decoration:none}.nav a:hover{color:var(--ink)}
 .nav .home{color:var(--ink);font-weight:600}
 .nav span{display:flex;gap:22px}
 .masthead{padding:64px 0 32px;border-bottom:1.5px solid var(--ink)}
 h1{font-size:clamp(36px,5vw,48px);font-weight:700;letter-spacing:-.02em;line-height:1;color:var(--ink);margin:0 0 10px}
-.masthead .kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 22px}
+.masthead .kicker{max-width:none;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 22px}
 .masthead p{font-size:19px;line-height:1.55;max-width:34em;color:var(--body)}
-.links{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;margin-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:14px;margin-top:16px}
 .links a{color:var(--quiet)}
 section{padding:0;margin-top:44px}
-.label{max-width:none;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin:0 0 22px;padding-bottom:7px;border-bottom:1px solid var(--rule)}
+.label{max-width:none;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin:0 0 22px;padding-bottom:7px;border-bottom:1px solid var(--rule)}
 h2{font-size:clamp(22px,2.6vw,26px);font-weight:700;line-height:1.25;color:var(--ink);margin:0 0 6px}
 h3{font-size:21px;font-weight:700;line-height:1.25;color:var(--ink);margin:56px 0 6px}
 h4{font-size:15px;font-weight:600;color:var(--ink);margin:28px 0 4px}
-.meta{font-size:13px;color:var(--quiet);margin:0 0 16px}
+.meta{font-size:14px;color:var(--quiet);margin:0 0 16px}
 .meta a{color:var(--quiet)}
 ul{margin:0 0 1em;padding-left:1.2em;max-width:42em}
 li{margin-bottom:.4em}
 .ba{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0 20px}
 @media(min-width:720px){.ba{grid-template-columns:1fr 1fr}}
-.ba div{padding:22px 24px;border-radius:12px;background:var(--tint);font-size:15px;line-height:1.55}
+.ba div{padding:22px 24px;border-radius:12px;background:var(--tint);font-size:16px;line-height:1.55}
 .ba .before{color:var(--quiet)}
 .ba .after{color:var(--ink);box-shadow:inset 3px 0 0 var(--accent)}
-.ba b{display:block;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet);margin-bottom:8px}
+.ba b{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet);margin-bottom:8px}
 .ba .after b{color:var(--accent)}
-.ba p{font-size:15px;margin:0 0 .7em;color:inherit}.ba p:last-child{margin:0}
-.why{font-size:15px;color:var(--body)}
+.ba p{font-size:16px;margin:0 0 .7em;color:inherit}.ba p:last-child{margin:0}
+.why{font-size:16px;color:var(--body)}
 code{font-family:'IBM Plex Mono',monospace;font-size:.85em;background:var(--tint);padding:1px 3px;border-radius:3px}
-footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);font-size:12px;color:var(--quiet)}
+footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);font-size:13px;color:var(--quiet)}
 footer a{color:var(--quiet)}
 @media print{
   body{font-size:12px;line-height:1.55}
@@ -82,7 +82,6 @@ footer a{color:var(--quiet)}
 <div class="page">
 
 <nav class="nav" aria-label="Site">
-  <a class="home" href="../product-design/">Petra Kühnle</a>
   <span><a href="#about">About</a><a href="#published">Published docs</a></span>
 </nav>
 
