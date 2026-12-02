@@ -8,77 +8,82 @@
 <meta property="og:title" content="Writing Samples · Petra Kühnle">
 <meta property="og:description" content="Published audio documentation on MDN Web Docs and librosa.">
 <meta property="og:url" content="https://petrakuhnle.github.io/portfolio/WritingSamples/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1d1d1f;--body:#424245;--quiet:#6e6e73;--link:#6E7AA5;--rule:#d2d2d7;--gray:#f5f5f7}
+:root{--ink:#22344C;--body:#33475C;--quiet:#5E6F7E;--accent:#6E7AA5;--rule:#D5DBE2;--tint:#F3F5F8}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;line-height:1.47;letter-spacing:-.022em;-webkit-font-smoothing:antialiased}
-.page{max-width:980px;margin:0 auto;padding:0 22px 80px}
-p{margin:0 0 .9em;max-width:42em;color:var(--body)}
-a{color:var(--link);text-decoration:none}
-a:hover{text-decoration:underline}
+body{margin:0;background:#fff;color:var(--body);font-family:'IBM Plex Sans',sans-serif;font-size:17px;line-height:1.6}
+.page{max-width:900px;margin:0 auto;padding:0 28px 80px}
+p{margin:0 0 .9em;max-width:42em}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
 strong{font-weight:600;color:var(--ink)}
-.nav{margin:0 calc(50% - 50vw);width:100vw;border-bottom:2px solid var(--link)}
-.nav ul{max-width:980px;margin:0 auto;padding:16px 22px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 22px;list-style:none;font-size:14px;letter-spacing:0}
-.nav li:first-child{margin-right:auto}.nav li:first-child a{font-weight:600;color:var(--ink)}
-.nav a{color:var(--link)}
-.masthead{text-align:center;padding:88px 0 72px}
-h1{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(40px,6vw,56px);font-weight:600;letter-spacing:-.005em;line-height:1.07;margin:0 0 14px}
-.kicker{font-size:21px;line-height:1.38;color:var(--quiet);margin:0 auto 28px;max-width:30em;letter-spacing:.004em}
-.masthead p{margin-left:auto;margin-right:auto;font-size:19px;line-height:1.5;max-width:34em}
-.masthead .links{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 28px;font-size:17px;margin-top:26px}
-.masthead .links a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-section{padding:72px 0 0}
-section.gray{background:var(--gray);margin:72px calc(50% - 50vw) 0;padding:72px calc(50vw - 50%) 72px}
-.eyebrow{display:block;font-size:14px;font-weight:600;color:var(--quiet);letter-spacing:-.01em;margin:0 0 6px}
-.eyebrow.pub{color:#248a3d}
-h2{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:clamp(28px,3.6vw,40px);font-weight:600;line-height:1.1;letter-spacing:0;margin:0 0 12px}
-h3{font-size:24px;font-weight:600;line-height:1.17;margin:48px 0 10px}
-.meta{font-size:14px;color:var(--quiet);margin:0 0 20px}
-ul,ol{margin:0 0 1em;padding-left:1.2em;max-width:42em;color:var(--body)}
-li{margin-bottom:.45em}
-.ba{display:grid;grid-template-columns:1fr;gap:16px;margin:24px 0 26px}
-@media(min-width:760px){.ba{grid-template-columns:1fr 1fr}}
-.ba div{padding:26px 28px;border-radius:18px;font-size:15px;line-height:1.5;background:#fff}
+.mono,.nav,.kicker,.links,.meta,.label,.ba b,footer{font-family:'JetBrains Mono',monospace}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 22px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.nav a{color:var(--quiet);text-decoration:none}.nav a:hover{color:var(--ink)}
+.nav .home{color:var(--ink);font-weight:700}
+.nav span{display:flex;gap:22px}
+.masthead{padding:64px 0 36px}
+h1{font-size:clamp(36px,5vw,48px);font-weight:700;letter-spacing:-.02em;line-height:1;color:var(--ink);margin:0 0 10px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:500;margin:0 0 22px}
+.masthead p{font-size:19px;line-height:1.55;max-width:34em;color:var(--body)}
+.links{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;margin-top:14px}
+.links a{color:var(--quiet)}
+section{border-top:2px solid var(--ink);padding:14px 0 0;margin-top:36px}
+.label{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin:0 0 22px}
+h2{font-size:clamp(22px,2.6vw,26px);font-weight:700;line-height:1.25;color:var(--ink);margin:0 0 6px}
+h3{font-size:21px;font-weight:700;line-height:1.25;color:var(--ink);margin:56px 0 6px}
+h4{font-size:15px;font-weight:600;color:var(--ink);margin:28px 0 4px}
+.meta{font-size:13px;color:var(--quiet);margin:0 0 16px}
+.meta a{color:var(--quiet)}
+ul{margin:0 0 1em;padding-left:1.2em;max-width:42em}
+li{margin-bottom:.4em}
+.ba{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0 20px}
+@media(min-width:720px){.ba{grid-template-columns:1fr 1fr}}
+.ba div{padding:20px 22px;border-radius:4px;background:var(--tint);font-size:15px;line-height:1.55}
 .ba .before{color:var(--quiet)}
-.ba b{display:block;font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--quiet);margin-bottom:10px}
-.ba .after b{color:var(--link)}
+.ba .after{color:var(--ink);border-left:3px solid var(--accent)}
+.ba b{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet);margin-bottom:8px}
+.ba .after b{color:var(--accent)}
 .ba p{font-size:15px;margin:0 0 .7em;color:inherit}.ba p:last-child{margin:0}
-code{font-family:"SF Mono",ui-monospace,Menlo,monospace;font-size:.86em;background:rgba(0,0,0,.05);padding:1px 6px;border-radius:5px}
-.tablewrap{overflow-x:auto;background:#fff;border-radius:18px;padding:6px 18px;margin:20px 0 26px}
-table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
-th,td{text-align:left;vertical-align:top;padding:14px 10px;border-bottom:1px solid var(--rule)}
-tr:last-child td{border-bottom:0}
-th{font-size:12px;font-weight:600;color:var(--quiet)}
-td.q{color:var(--quiet)}
-footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--rule);font-size:12px;color:var(--quiet)}
+.why{font-size:15px;color:var(--body)}
+code{font-family:'JetBrains Mono',monospace;font-size:.85em;background:var(--tint);padding:1px 5px;border-radius:3px}
+footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);font-size:12px;color:var(--quiet)}
+footer a{color:var(--quiet)}
 @media print{
-  body{font-size:10.5pt;letter-spacing:0}
-  .nav,.masthead .links .web,footer{display:none}
-  .masthead{padding:0 0 18px;text-align:left}
-  .masthead p,.kicker{margin-left:0;font-size:11.5pt}
-  .masthead .links{justify-content:flex-start}
-  h1{font-size:26pt}
-  section,section.gray{padding:14px 0 0;margin:0;background:none}
-  .tablewrap{break-inside:avoid}
-  h2{font-size:17pt;break-after:avoid}
-  h3,.meta,.eyebrow{break-after:avoid}
-  h3{margin-top:22px}
-  .ba,table,tr{break-inside:avoid}
-  .ba{grid-template-columns:1fr 1fr}
-  .ba div,.tablewrap{background:#f5f5f7 !important;padding:12px 14px;border-radius:10px}
-  .ba p,table{font-size:9.5pt}
-  @page{size:A4;margin:16mm 16mm 18mm}
+  body{font-size:12px;line-height:1.55}
+  .page{padding:0;max-width:none}
+  .nav,.links .web,footer{display:none}
+  .masthead{padding:0 0 14px}
+  h1{font-size:30px;margin-bottom:6px}
+  .kicker{font-size:11.5px;margin-bottom:10px}
+  .masthead p{font-size:12.5px;line-height:1.6;max-width:48em}
+  .links{font-size:10px;margin-top:6px}
+  section{margin-top:16px;padding-top:9px}
+  .label{font-size:10.5px;margin-bottom:12px}
+  h2{font-size:15px;break-after:avoid}
+  h3{font-size:13.5px;margin-top:22px;break-after:avoid}
+  h4{font-size:12.5px;margin-top:14px;break-after:avoid}
+  .meta{font-size:10px;margin-bottom:8px;break-after:avoid}
+  .ba{grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 10px;break-inside:avoid}
+  .ba div{padding:10px 12px}
+  .ba div,.ba p,.why{font-size:11px}
+  .ba b{font-size:9.5px;margin-bottom:5px}
+  code{font-size:10.5px}
+  .pb{break-before:page}
+  @page{size:A4;margin:14mm 15mm}
 }
 </style>
 </head>
 <body>
 <div class="page">
 
-<nav class="nav" aria-label="Site"><ul>
-  <li><a href="../product-design/">Petra Kühnle</a></li>
-  <li><a href="#about">About</a></li>
-  <li><a href="#published">Published docs</a></li>
-</ul></nav>
+<nav class="nav" aria-label="Site">
+  <a class="home" href="../product-design/">Petra Kühnle</a>
+  <span><a href="#about">About</a><a href="#published">Published docs</a></span>
+</nav>
 
 <header class="masthead">
   <h1>Petra Kühnle</h1>
@@ -95,13 +100,15 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--rule);font-si
 <main>
 
 <section id="about">
-  <h2>About my writing</h2>
+  <p class="label">About my writing</p>
   <p>From 2016 to 2020 I worked at AppleCare in Cork. I started in iTunes &amp; App Store support and became a Tier 4 Pro Apps Advisor for Logic Pro and Final Cut Pro. Every day I took users through Apple's troubleshooting guides in German and English. I adapted each step to the person and reported guides that were unclear or out of date. In 2018 I received the AppleCare Excellence Award.</p>
   <p>After Apple I worked as a UI/UX designer, writing user stories and specs. In 2026 I contributed to the MDN and librosa documentation. German is my first language. I've lived and worked in English since 2012, and I speak Dutch fluently.</p>
 </section>
 
-<section id="published" class="gray">
-  <span class="eyebrow pub">Published</span><h2>MDN Web Docs: AudioSession introduction</h2>
+<section id="published">
+  <p class="label">Published documentation</p>
+
+  <h2>MDN Web Docs: AudioSession introduction</h2>
   <p class="meta">Merged 4 May 2026 · <a href="https://github.com/mdn/content/pull/43992">mdn/content #43992</a></p>
   <p>I cut the introduction from four sentences to two and said what the user hears: other audio pauses, gets quieter or keeps playing.</p>
   <div class="ba">
@@ -120,22 +127,31 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--rule);font-si
     <li>I added other browser tabs, which were missing.</li>
   </ul>
 
-  <span class="eyebrow pub" style="margin-top:48px">Published</span><h3 style="margin-top:0">MDN Web Docs: Web Audio API accuracy fixes</h3>
+  <h3 class="pb">MDN Web Docs: Web Audio API accuracy fixes</h3>
   <p>Two one-line fixes on the Web Audio API overview.</p>
-  <div class="tablewrap"><table>
-    <thead><tr><th>Fix</th><th>Before</th><th>After</th><th>Why</th></tr></thead>
-    <tbody>
-      <tr><td><a href="https://github.com/mdn/content/pull/43936">#43936</a><br>27 Apr 2026</td><td class="q">“Sources provide arrays of sound intensities (samples) at very small timeslices”</td><td>“Sources provide arrays of samples — measurements of the audio signal's amplitude at successive moments in time”</td><td>Sound intensity is a different quantity. A sample measures amplitude.</td></tr>
-      <tr><td><a href="https://github.com/mdn/content/pull/43935">#43935</a><br>6 May 2026</td><td class="q">“a periodic waveform, such as a sine or triangle wave”</td><td>“a periodic waveform, which can be sine, square, sawtooth, triangle, or custom”</td><td>The old text named only two of the five types.</td></tr>
-    </tbody>
-  </table></div>
 
-  <span class="eyebrow pub" style="margin-top:48px">Published</span><h3 style="margin-top:0">librosa: contributing guide on the documentation site</h3>
+  <h4>Samples</h4>
+  <p class="meta">Merged 27 Apr 2026 · <a href="https://github.com/mdn/content/pull/43936">mdn/content #43936</a></p>
+  <div class="ba">
+    <div class="before"><b>Before</b><p>“Sources provide arrays of sound intensities (samples) at very small timeslices”</p></div>
+    <div class="after"><b>After</b><p>“Sources provide arrays of samples — measurements of the audio signal's amplitude at successive moments in time”</p></div>
+  </div>
+  <p class="why">Sound intensity is a different quantity. A sample measures amplitude.</p>
+
+  <h4>Oscillator waveforms</h4>
+  <p class="meta">Merged 6 May 2026 · <a href="https://github.com/mdn/content/pull/43935">mdn/content #43935</a></p>
+  <div class="ba">
+    <div class="before"><b>Before</b><p>“a periodic waveform, such as a sine or triangle wave”</p></div>
+    <div class="after"><b>After</b><p>“a periodic waveform, which can be sine, square, sawtooth, triangle, or custom”</p></div>
+  </div>
+  <p class="why">The old text named only two of the five types.</p>
+
+  <h3>librosa: contributing guide on the documentation site</h3>
   <p class="meta">Merged 11 May 2026 · shipped in librosa 1.0 · <a href="https://github.com/librosa/librosa/pull/2009">librosa/librosa #2009</a></p>
   <p>librosa is a Python library for audio and music analysis. Its contributing guide was only in the code repository, so people reading the docs never saw it. The release notes list me as a new contributor.</p>
   <ul>
     <li>I added a Contributing page to the docs. It reuses <code>CONTRIBUTING.md</code>, so there's one copy to maintain.</li>
-    <li>The guide pointed to a README in a <code>doc/</code> folder that doesn't exist. It now links to <code>docs/BUILD.md</code>.</li>
+    <li>The guide pointed to a README in a <code>doc/</code> folder that doesn't exist. I replaced it with a link to <code>docs/BUILD.md</code>.</li>
     <li>Markdown and reStructuredText, reviewed by the maintainer on GitHub.</li>
   </ul>
 </section>
